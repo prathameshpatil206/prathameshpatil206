@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 230" width="840" height="230" role="img" aria-label="Prathamesh - Animated Space Black Hole Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-label="Prathamesh - 3D Animated Black Hole Banner">
   <defs>
-    <!-- Background gradient -->
+    <!-- Deep space background gradient -->
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060913" />
-      <stop offset="60%" stop-color="#0B1120" />
-      <stop offset="100%" stop-color="#05070E" />
+      <stop offset="0%" stop-color="#03050C" />
+      <stop offset="55%" stop-color="#070C18" />
+      <stop offset="100%" stop-color="#020409" />
     </linearGradient>
 
     <!-- Name text gradient -->
@@ -21,34 +21,62 @@
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
     </linearGradient>
 
-    <!-- Outer blue cosmic glow -->
-    <radialGradient id="blueHalo" cx="50%" cy="50%" r="50%">
-      <stop offset="38%" stop-color="#000000" stop-opacity="0" />
-      <stop offset="58%" stop-color="#0EA5E9" stop-opacity="0.35" />
-      <stop offset="76%" stop-color="#38BDF8" stop-opacity="0.14" />
+    <!-- 3D Event horizon spherical depth -->
+    <radialGradient id="shadowSphere" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#010206" />
+      <stop offset="72%" stop-color="#020612" />
+      <stop offset="92%" stop-color="#06162D" />
+      <stop offset="100%" stop-color="#0C2A4D" />
+    </radialGradient>
+
+    <!-- Outer blue gravitational lensing halo -->
+    <radialGradient id="blueLensing" cx="50%" cy="50%" r="50%">
+      <stop offset="42%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="58%" stop-color="#0284C7" stop-opacity="0.32" />
+      <stop offset="72%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="86%" stop-color="#0369A1" stop-opacity="0.08" />
       <stop offset="100%" stop-color="#000000" stop-opacity="0" />
     </radialGradient>
 
-    <!-- Inner orange-gold photon ring glow -->
-    <radialGradient id="photonGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="44%" stop-color="#000000" stop-opacity="1" />
-      <stop offset="52%" stop-color="#FEF08A" stop-opacity="0.95" />
-      <stop offset="62%" stop-color="#F97316" stop-opacity="0.85" />
-      <stop offset="76%" stop-color="#EA580C" stop-opacity="0.25" />
+    <!-- Warm photon ring glow (brighter on left for relativistic Doppler beaming) -->
+    <radialGradient id="photonRing" cx="46%" cy="50%" r="52%">
+      <stop offset="46%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="52%" stop-color="#FEF9C3" stop-opacity="0.98" />
+      <stop offset="59%" stop-color="#FDBA74" stop-opacity="0.9" />
+      <stop offset="68%" stop-color="#EA580C" stop-opacity="0.55" />
+      <stop offset="80%" stop-color="#9A3412" stop-opacity="0.15" />
       <stop offset="100%" stop-color="#000000" stop-opacity="0" />
     </radialGradient>
 
-    <!-- Accretion disk streak gradient -->
-    <linearGradient id="diskStreak" x1="0%" y1="0%" x2="100%" y2="0%">
+    <!-- Front accretion disk warm upper glow -->
+    <linearGradient id="frontDiskWarm" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0" />
-      <stop offset="20%" stop-color="#F97316" stop-opacity="0.85" />
-      <stop offset="45%" stop-color="#FEF08A" stop-opacity="1" />
-      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.9" />
-      <stop offset="80%" stop-color="#F97316" stop-opacity="0.8" />
-      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0" />
+      <stop offset="18%" stop-color="#F97316" stop-opacity="0.85" />
+      <stop offset="38%" stop-color="#FEF08A" stop-opacity="0.98" />
+      <stop offset="62%" stop-color="#EA580C" stop-opacity="0.85" />
+      <stop offset="85%" stop-color="#C2410C" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
     </linearGradient>
 
-    <!-- Soft blur filters -->
+    <!-- Front accretion disk cool blue lower edge -->
+    <linearGradient id="frontDiskBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0" />
+      <stop offset="22%" stop-color="#38BDF8" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.95" />
+      <stop offset="78%" stop-color="#0EA5E9" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Flared lensing wings (left & right) -->
+    <linearGradient id="wingWarm" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="30%" stop-color="#F97316" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#FEF08A" stop-opacity="0.9" />
+      <stop offset="70%" stop-color="#F97316" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Soft & heavy blur filters -->
     <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="5" result="blur" />
       <feMerge>
@@ -57,151 +85,181 @@
       </feMerge>
     </filter>
 
+    <filter id="diskBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" />
+    </filter>
+
     <filter id="heavyBlur" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="9" />
+      <feGaussianBlur stdDeviation="12" />
     </filter>
 
     <clipPath id="cardClip">
-      <rect width="840" height="230" rx="16" ry="16" />
+      <rect width="900" height="340" rx="18" ry="18" />
     </clipPath>
   </defs>
 
   <g clip-path="url(#cardClip)">
     <!-- Deep space background -->
-    <rect width="840" height="230" fill="url(#bgGrad)" />
+    <rect width="900" height="340" fill="url(#bgGrad)" />
 
-    <!-- Subtle twinkling stars -->
+    <!-- Subtle twinkling starfield -->
     <g fill="#E2E8F0">
-      <circle cx="48" cy="36" r="1.2" opacity="0.6">
+      <circle cx="45" cy="44" r="1.2" opacity="0.6">
         <animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.4s" repeatCount="indefinite" />
       </circle>
-      <circle cx="145" cy="28" r="0.9" opacity="0.5">
+      <circle cx="165" cy="34" r="0.9" opacity="0.5">
         <animate attributeName="opacity" values="0.7;0.15;0.7" dur="4.2s" repeatCount="indefinite" />
       </circle>
-      <circle cx="290" cy="44" r="1.1" opacity="0.4">
-        <animate attributeName="opacity" values="0.15;0.8;0.15" dur="2.9s" repeatCount="indefinite" />
+      <circle cx="320" cy="52" r="1.1" opacity="0.45">
+        <animate attributeName="opacity" values="0.15;0.85;0.15" dur="2.9s" repeatCount="indefinite" />
       </circle>
-      <circle cx="410" cy="25" r="1.3" opacity="0.5">
+      <circle cx="445" cy="32" r="1.3" opacity="0.55">
         <animate attributeName="opacity" values="0.8;0.2;0.8" dur="3.8s" repeatCount="indefinite" />
       </circle>
-      <circle cx="515" cy="52" r="0.9" opacity="0.6">
-        <animate attributeName="opacity" values="0.2;0.75;0.2" dur="4.5s" repeatCount="indefinite" />
-      </circle>
-      <circle cx="790" cy="38" r="1.2" opacity="0.7">
+      <circle cx="845" cy="46" r="1.3" opacity="0.7">
         <animate attributeName="opacity" values="0.3;0.95;0.3" dur="3.1s" repeatCount="indefinite" />
       </circle>
-      <circle cx="808" cy="185" r="1.1" opacity="0.5">
+      <circle cx="860" cy="285" r="1.1" opacity="0.5">
         <animate attributeName="opacity" values="0.85;0.2;0.85" dur="3.6s" repeatCount="indefinite" />
       </circle>
-      <circle cx="530" cy="195" r="1.0" opacity="0.5">
+      <circle cx="485" cy="300" r="1.0" opacity="0.5">
         <animate attributeName="opacity" values="0.2;0.75;0.2" dur="4.0s" repeatCount="indefinite" />
       </circle>
-      <circle cx="110" cy="198" r="1.1" opacity="0.4">
+      <circle cx="95" cy="295" r="1.1" opacity="0.45">
         <animate attributeName="opacity" values="0.7;0.2;0.7" dur="3.3s" repeatCount="indefinite" />
       </circle>
-      <circle cx="355" cy="192" r="0.8" opacity="0.5">
+      <circle cx="280" cy="280" r="0.9" opacity="0.5">
         <animate attributeName="opacity" values="0.2;0.8;0.2" dur="2.7s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="410" cy="220" r="0.8" opacity="0.4">
+        <animate attributeName="opacity" values="0.6;0.15;0.6" dur="4.4s" repeatCount="indefinite" />
       </circle>
     </g>
 
-    <!-- Left side: Name & static role -->
-    <g transform="translate(56, 72)">
-      <text x="0" y="0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#94A3B8" letter-spacing="1.5">
+    <!-- Left side: Name & Animated Skills Slideshow -->
+    <g transform="translate(64, 118)">
+      <text x="0" y="0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#94A3B8" letter-spacing="1.8">
         HELLO, I'M
       </text>
 
-      <!-- Animated glowing name -->
-      <text x="0" y="48" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" fill="url(#nameGrad)" letter-spacing="-0.5" filter="url(#softGlow)">
+      <!-- Glowing Name -->
+      <text x="0" y="54" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="url(#nameGrad)" letter-spacing="-0.5" filter="url(#softGlow)">
         Prathamesh
         <animate attributeName="opacity" values="0.92;1;0.92" dur="3.5s" repeatCount="indefinite" />
       </text>
 
-      <!-- Animated accent underline -->
-      <rect x="0" y="64" width="220" height="3" rx="1.5" fill="url(#lineGrad)">
-        <animate attributeName="width" values="160;240;160" dur="4s" repeatCount="indefinite" />
+      <!-- Animated Accent Bar -->
+      <rect x="0" y="72" width="240" height="3.5" rx="1.75" fill="url(#lineGrad)">
+        <animate attributeName="width" values="175;265;175" dur="4s" repeatCount="indefinite" />
       </rect>
 
-      <text x="0" y="96" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#94A3B8" letter-spacing="0.4">
+      <!-- Skills Label + Slideshow -->
+      <text x="0" y="108" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#94A3B8" letter-spacing="0.4">
         Skills:
       </text>
 
-      <!-- Animated slideshow of skills -->
-      <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#38BDF8" letter-spacing="0.4">
-        <text x="58" y="96" opacity="0">
+      <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#38BDF8" letter-spacing="0.4">
+        <text x="64" y="108" opacity="0">
           Web Development
           <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.22;0.25;1" dur="10s" repeatCount="indefinite" />
-          <animate attributeName="y" values="104;96;96;88;104" keyTimes="0;0.03;0.22;0.25;1" dur="10s" repeatCount="indefinite" />
+          <animate attributeName="y" values="117;108;108;99;117" keyTimes="0;0.03;0.22;0.25;1" dur="10s" repeatCount="indefinite" />
         </text>
-        <text x="58" y="96" opacity="0">
+        <text x="64" y="108" opacity="0">
           C Programming
           <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.28;0.47;0.50;1" dur="10s" repeatCount="indefinite" />
-          <animate attributeName="y" values="104;104;96;96;88;104" keyTimes="0;0.25;0.28;0.47;0.50;1" dur="10s" repeatCount="indefinite" />
+          <animate attributeName="y" values="117;117;108;108;99;117" keyTimes="0;0.25;0.28;0.47;0.50;1" dur="10s" repeatCount="indefinite" />
         </text>
-        <text x="58" y="96" opacity="0">
+        <text x="64" y="108" opacity="0">
           C++ &amp; DSA
           <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.50;0.53;0.72;0.75;1" dur="10s" repeatCount="indefinite" />
-          <animate attributeName="y" values="104;104;96;96;88;104" keyTimes="0;0.50;0.53;0.72;0.75;1" dur="10s" repeatCount="indefinite" />
+          <animate attributeName="y" values="117;117;108;108;99;117" keyTimes="0;0.50;0.53;0.72;0.75;1" dur="10s" repeatCount="indefinite" />
         </text>
-        <text x="58" y="96" opacity="0">
+        <text x="64" y="108" opacity="0">
           AI/ML
           <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.75;0.78;0.97;1" dur="10s" repeatCount="indefinite" />
-          <animate attributeName="y" values="104;104;96;96;88" keyTimes="0;0.75;0.78;0.97;1" dur="10s" repeatCount="indefinite" />
+          <animate attributeName="y" values="117;117;108;108;99" keyTimes="0;0.75;0.78;0.97;1" dur="10s" repeatCount="indefinite" />
         </text>
       </g>
     </g>
 
-    <!-- Right side: Animated Gargantua-style Space Black Hole -->
-    <g transform="translate(665, 115)">
-      <!-- Outer blue lensing halo -->
-      <circle cx="0" cy="0" r="105" fill="url(#blueHalo)">
-        <animate attributeName="r" values="102;109;102" dur="5s" repeatCount="indefinite" />
+    <!-- Right side: 3D Animated Gargantua Black Hole -->
+    <g transform="translate(655, 170)">
+
+      <!-- 1. Outer ambient blue gravitational lensing halo -->
+      <circle cx="0" cy="0" r="158" fill="url(#blueLensing)">
+        <animate attributeName="r" values="154;163;154" dur="5.5s" repeatCount="indefinite" />
       </circle>
 
-      <!-- Outer blurred orange/blue ring -->
-      <circle cx="0" cy="0" r="66" fill="none" stroke="#F97316" stroke-width="10" opacity="0.45" filter="url(#heavyBlur)">
-        <animate attributeName="opacity" values="0.38;0.58;0.38" dur="3.8s" repeatCount="indefinite" />
+      <!-- 2. Outer flared relativistic wings (tilted with disk) -->
+      <g transform="rotate(-14)">
+        <path d="M -215 -10 Q -110 -55 0 -88 Q 110 -55 215 -10 Q 110 -32 0 -70 Q -110 -32 -215 -10 Z" fill="url(#wingWarm)" opacity="0.55" filter="url(#diskBlur)">
+          <animate attributeName="opacity" values="0.45;0.7;0.45" dur="4.2s" repeatCount="indefinite" />
+        </path>
+        <path d="M -205 18 Q -105 55 0 88 Q 105 55 205 18 Q 105 34 0 70 Q -105 34 -205 18 Z" fill="url(#wingWarm)" opacity="0.48" filter="url(#diskBlur)">
+          <animate attributeName="opacity" values="0.38;0.62;0.38" dur="4.2s" repeatCount="indefinite" />
+        </path>
+        <!-- Outer blue lensed wing outlines -->
+        <path d="M -225 -6 Q -115 -70 0 -106 Q 115 -70 225 -6" fill="none" stroke="#38BDF8" stroke-width="2.2" opacity="0.4" filter="url(#diskBlur)" />
+        <path d="M -225 14 Q -115 70 0 106 Q 115 70 225 14" fill="none" stroke="#38BDF8" stroke-width="2.2" opacity="0.35" filter="url(#diskBlur)" />
+      </g>
+
+      <!-- 3. Bright warm photon ring glow -->
+      <circle cx="0" cy="0" r="132" fill="url(#photonRing)">
+        <animate attributeName="r" values="129;135;129" dur="4s" repeatCount="indefinite" />
       </circle>
 
-      <!-- Photon ring glow -->
-      <circle cx="0" cy="0" r="88" fill="url(#photonGlow)">
-        <animate attributeName="r" values="85;90;85" dur="4s" repeatCount="indefinite" />
-      </circle>
-
-      <!-- Rotating plasma swirls around the event horizon -->
+      <!-- 4. Rotating 3D lensed plasma streams around the event horizon -->
       <g>
         <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="14s" repeatCount="indefinite" />
-        <circle cx="0" cy="0" r="56" fill="none" stroke="#FDBA74" stroke-width="2.5" stroke-dasharray="60 35 25 45" opacity="0.85" filter="url(#softGlow)" />
-        <circle cx="0" cy="0" r="62" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-dasharray="45 55 30 60" opacity="0.65" />
+        <circle cx="0" cy="0" r="82" fill="none" stroke="#FEF08A" stroke-width="3.5" stroke-dasharray="95 45 50 65" opacity="0.88" filter="url(#softGlow)" />
+        <circle cx="0" cy="0" r="90" fill="none" stroke="#F97316" stroke-width="2.8" stroke-dasharray="70 55 85 45" opacity="0.78" />
+        <circle cx="0" cy="0" r="102" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="60 80 40 90" opacity="0.6" />
       </g>
 
       <g>
-        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="20s" repeatCount="indefinite" />
-        <circle cx="0" cy="0" r="52" fill="none" stroke="#FEF08A" stroke-width="2" stroke-dasharray="80 40" opacity="0.9" />
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="22s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="76" fill="none" stroke="#FDBA74" stroke-width="2.2" stroke-dasharray="110 50" opacity="0.85" />
+        <circle cx="0" cy="0" r="96" fill="none" stroke="#7DD3FC" stroke-width="1.5" stroke-dasharray="45 95" opacity="0.55" />
       </g>
 
-      <!-- Event horizon (pure black center) -->
-      <circle cx="0" cy="0" r="44" fill="#020308" />
+      <!-- 5. 3D Event Horizon Shadow Sphere (occludes back of disk, has subtle deep-blue rim) -->
+      <circle cx="0" cy="0" r="67" fill="url(#shadowSphere)" />
 
-      <!-- Tilted front accretion disk streak (like the attached black hole photo) -->
+      <!-- Subtle inner photon edge -->
+      <circle cx="0" cy="0" r="68" fill="none" stroke="#FEF9C3" stroke-width="1.4" opacity="0.75" filter="url(#softGlow)" />
+
+      <!-- 6. Foreground 3D Tilted Accretion Disk (passes IN FRONT of the black hole shadow) -->
       <g transform="rotate(-14)">
-        <ellipse cx="0" cy="0" rx="132" ry="11" fill="url(#diskStreak)" opacity="0.35" filter="url(#softGlow)">
-          <animate attributeName="opacity" values="0.28;0.48;0.28" dur="3.2s" repeatCount="indefinite" />
-        </ellipse>
-        <ellipse cx="0" cy="0" rx="126" ry="3.5" fill="url(#diskStreak)" opacity="0.92">
-          <animate attributeName="rx" values="122;130;122" dur="4.2s" repeatCount="indefinite" />
-        </ellipse>
-        <ellipse cx="0" cy="2" rx="115" ry="1.8" fill="#38BDF8" opacity="0.55" />
+        <!-- Soft outer glow of foreground disk -->
+        <ellipse cx="0" cy="-2" rx="220" ry="13" fill="url(#frontDiskWarm)" opacity="0.4" filter="url(#heavyBlur)" />
+
+        <!-- Warm orange-gold upper plasma band -->
+        <ellipse cx="0" cy="-3.5" rx="215" ry="6.5" fill="url(#frontDiskWarm)" opacity="0.92" filter="url(#diskBlur)" />
+
+        <!-- Dark dust lane in center of foreground disk for 3D depth -->
+        <ellipse cx="0" cy="0.5" rx="205" ry="3.2" fill="#050814" opacity="0.88" />
+
+        <!-- Cool ice-blue lower edge of foreground disk -->
+        <ellipse cx="0" cy="4.2" rx="212" ry="4" fill="url(#frontDiskBlue)" opacity="0.88" filter="url(#diskBlur)" />
+
+        <!-- Animated flowing plasma streaks racing across the front of the black hole -->
+        <line x1="-210" y1="-2" x2="210" y2="-2" stroke="#FEF08A" stroke-width="1.8" stroke-dasharray="55 85 30 95" stroke-linecap="round" opacity="0.9">
+          <animate attributeName="stroke-dashoffset" from="0" to="-265" dur="2.6s" repeatCount="indefinite" />
+        </line>
+        <line x1="-205" y1="3.5" x2="205" y2="3.5" stroke="#7DD3FC" stroke-width="1.6" stroke-dasharray="40 90 65 70" stroke-linecap="round" opacity="0.85">
+          <animate attributeName="stroke-dashoffset" from="0" to="-265" dur="3.2s" repeatCount="indefinite" />
+        </line>
       </g>
 
-      <!-- Orbiting glowing particles -->
+      <!-- 7. Orbiting relativistic dust particles -->
       <g>
-        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="9s" repeatCount="indefinite" />
-        <circle cx="72" cy="0" r="1.6" fill="#FEF08A" opacity="0.9" />
-        <circle cx="-68" cy="14" r="1.2" fill="#38BDF8" opacity="0.8" />
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="10s" repeatCount="indefinite" />
+        <circle cx="112" cy="-12" r="1.6" fill="#FEF08A" opacity="0.9" />
+        <circle cx="-106" cy="22" r="1.3" fill="#38BDF8" opacity="0.85" />
       </g>
     </g>
 
-    <!-- Subtle border -->
-    <rect x="0.5" y="0.5" width="839" height="229" rx="15.5" ry="15.5" fill="none" stroke="#1E293B" stroke-width="1" />
+    <!-- Subtle card border -->
+    <rect x="0.5" y="0.5" width="899" height="339" rx="17.5" ry="17.5" fill="none" stroke="#1E293B" stroke-width="1" />
   </g>
 </svg>
