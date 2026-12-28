@@ -121,9 +121,33 @@
         <animate attributeName="width" values="160;240;160" dur="4s" repeatCount="indefinite" />
       </rect>
 
-      <text x="0" y="96" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#CBD5E1" letter-spacing="0.4">
-        Web Developer  •  C++ &amp; DSA
+      <text x="0" y="96" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#94A3B8" letter-spacing="0.4">
+        Skills:
       </text>
+
+      <!-- Animated slideshow of skills -->
+      <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#38BDF8" letter-spacing="0.4">
+        <text x="58" y="96" opacity="0">
+          Web Development
+          <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.22;0.25;1" dur="10s" repeatCount="indefinite" />
+          <animate attributeName="y" values="104;96;96;88;104" keyTimes="0;0.03;0.22;0.25;1" dur="10s" repeatCount="indefinite" />
+        </text>
+        <text x="58" y="96" opacity="0">
+          C Programming
+          <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.28;0.47;0.50;1" dur="10s" repeatCount="indefinite" />
+          <animate attributeName="y" values="104;104;96;96;88;104" keyTimes="0;0.25;0.28;0.47;0.50;1" dur="10s" repeatCount="indefinite" />
+        </text>
+        <text x="58" y="96" opacity="0">
+          C++ &amp; DSA
+          <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.50;0.53;0.72;0.75;1" dur="10s" repeatCount="indefinite" />
+          <animate attributeName="y" values="104;104;96;96;88;104" keyTimes="0;0.50;0.53;0.72;0.75;1" dur="10s" repeatCount="indefinite" />
+        </text>
+        <text x="58" y="96" opacity="0">
+          AI/ML
+          <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.75;0.78;0.97;1" dur="10s" repeatCount="indefinite" />
+          <animate attributeName="y" values="104;104;96;96;88" keyTimes="0;0.75;0.78;0.97;1" dur="10s" repeatCount="indefinite" />
+        </text>
+      </g>
     </g>
 
     <!-- Right side: Animated Gargantua-style Space Black Hole -->
