@@ -42,13 +42,13 @@
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/prathamesh-patil-230483369/" target="_blank">
+<a href="https://www.linkedin.com/in/prathamesh-patil-230483369/" target="_blank" rel="noopener noreferrer">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="https://x.com/pdpaics" target="_blank">
+<a href="https://x.com/pdpaics" target="_blank" rel="noopener noreferrer">
   <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
 </a>
-<a href="mailto:dprathampatil2007@gmail.com">
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=dprathampatil2007@gmail.com" target="_blank" rel="noopener noreferrer">
   <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
