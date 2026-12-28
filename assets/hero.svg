@@ -7,12 +7,24 @@
       <stop offset="100%" stop-color="#05070E" />
     </linearGradient>
 
-    <!-- Name text gradient -->
+    <!-- Name text gradient: glowing yellow-orange-red with a touch of white shine -->
     <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F8FAFC" />
-      <stop offset="55%" stop-color="#BAE6FD" />
-      <stop offset="100%" stop-color="#FDBA74" />
+      <stop offset="0%" stop-color="#FFFBEB" />
+      <stop offset="22%" stop-color="#FDE047" />
+      <stop offset="62%" stop-color="#F97316" />
+      <stop offset="100%" stop-color="#EF4444" />
     </linearGradient>
+
+    <!-- Warm shiny glow filter for name -->
+    <filter id="nameGlow" x="-30%" y="-40%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="blur1" />
+      <feGaussianBlur stdDeviation="2" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur1" />
+        <feMergeNode in="blur2" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
 
     <!-- Accent line gradient -->
     <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -104,48 +116,48 @@
       </circle>
     </g>
 
-    <!-- Left side: Name & static role -->
-    <g transform="translate(56, 72)">
-      <text x="0" y="0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#94A3B8" letter-spacing="1.5">
+    <!-- Left side: Name & Animated Skills Slideshow -->
+    <g transform="translate(50, 62)">
+      <text x="0" y="0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#94A3B8" letter-spacing="1.8">
         HELLO, I'M
       </text>
 
-      <!-- Animated glowing name -->
-      <text x="0" y="48" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" fill="url(#nameGrad)" letter-spacing="-0.5" filter="url(#softGlow)">
+      <!-- Animated glowing shiny name -->
+      <text x="0" y="56" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" fill="url(#nameGrad)" letter-spacing="-0.5" filter="url(#nameGlow)">
         Prathamesh
-        <animate attributeName="opacity" values="0.92;1;0.92" dur="3.5s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.9;1;0.9" dur="3s" repeatCount="indefinite" />
       </text>
 
       <!-- Animated accent underline -->
-      <rect x="0" y="64" width="220" height="3" rx="1.5" fill="url(#lineGrad)">
-        <animate attributeName="width" values="160;240;160" dur="4s" repeatCount="indefinite" />
+      <rect x="0" y="74" width="240" height="3.5" rx="1.75" fill="url(#lineGrad)">
+        <animate attributeName="width" values="180;280;180" dur="4s" repeatCount="indefinite" />
       </rect>
 
-      <text x="0" y="96" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#94A3B8" letter-spacing="0.4">
+      <text x="0" y="112" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#94A3B8" letter-spacing="0.4">
         Skills:
       </text>
 
       <!-- Animated slideshow of skills -->
-      <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#38BDF8" letter-spacing="0.4">
-        <text x="58" y="96" opacity="0">
+      <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#38BDF8" letter-spacing="0.4">
+        <text x="68" y="112" opacity="0">
           Web Development
           <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.22;0.25;1" dur="10s" repeatCount="indefinite" />
-          <animate attributeName="y" values="104;96;96;88;104" keyTimes="0;0.03;0.22;0.25;1" dur="10s" repeatCount="indefinite" />
+          <animate attributeName="y" values="122;112;112;102;122" keyTimes="0;0.03;0.22;0.25;1" dur="10s" repeatCount="indefinite" />
         </text>
-        <text x="58" y="96" opacity="0">
+        <text x="68" y="112" opacity="0">
           C Programming
           <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.28;0.47;0.50;1" dur="10s" repeatCount="indefinite" />
-          <animate attributeName="y" values="104;104;96;96;88;104" keyTimes="0;0.25;0.28;0.47;0.50;1" dur="10s" repeatCount="indefinite" />
+          <animate attributeName="y" values="122;122;112;112;102;122" keyTimes="0;0.25;0.28;0.47;0.50;1" dur="10s" repeatCount="indefinite" />
         </text>
-        <text x="58" y="96" opacity="0">
+        <text x="68" y="112" opacity="0">
           C++ &amp; DSA
           <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.50;0.53;0.72;0.75;1" dur="10s" repeatCount="indefinite" />
-          <animate attributeName="y" values="104;104;96;96;88;104" keyTimes="0;0.50;0.53;0.72;0.75;1" dur="10s" repeatCount="indefinite" />
+          <animate attributeName="y" values="122;122;112;112;102;122" keyTimes="0;0.50;0.53;0.72;0.75;1" dur="10s" repeatCount="indefinite" />
         </text>
-        <text x="58" y="96" opacity="0">
+        <text x="68" y="112" opacity="0">
           AI/ML
           <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.75;0.78;0.97;1" dur="10s" repeatCount="indefinite" />
-          <animate attributeName="y" values="104;104;96;96;88" keyTimes="0;0.75;0.78;0.97;1" dur="10s" repeatCount="indefinite" />
+          <animate attributeName="y" values="122;122;112;112;102" keyTimes="0;0.75;0.78;0.97;1" dur="10s" repeatCount="indefinite" />
         </text>
       </g>
     </g>
